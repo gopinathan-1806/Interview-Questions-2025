@@ -742,3 +742,23 @@ Godigit -  AI Lead - 1st Round  - 04 Nov 2026
 13. difference between deep copy and shallow copy in Python?
 14. How would you process a 10,000 documents without overwhelming and an embedding API?
 
+==================================================================================>
+Artizent -  Cloud AI  - 1st Round  - 12 Nov 2026
+==================================================================================>
+
+1. MCP integrations with internal APIs and cloud platforms
+2. Native alternatives to Grafana for alerting and monitoring
+3. How do you manually troubleshoot a Kubernetes pod stuck in a crash loop?
+4. How do you troubleshoot a sudden increase in latency for an AI endpoint when CPU and memory usage are normal?
+5. Experience with RAG pipelines
+6. Did you build the retrieval-augmented generation pipeline yourself or take it over?
+7. What would you check first if retrieval-augmented generation responses suddenly become vague and irrelevant?
+8. What is an acceptable hallucination rate for a production retrieval-augmented generation system?
+9. How would you handle an accidentally exposed API key in your codebase?
+10. How do you rotate an exposed API key without causing downtime for your production application?
+11. How do you protect model context protocol servers?
+12. How do you detect a compromise or malicious prompt injection attack on a model context protocol server?
+13. Where do you place guardrails, security policies, and governance in an artificial intelligence architecture?
+14. Can an artificial intelligence language model prompt block or prevent injection attacks?
+15. Can a large language model prevent prompt injection on its own?
+
