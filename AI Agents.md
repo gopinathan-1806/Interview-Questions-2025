@@ -1,6 +1,10 @@
 
 # AI Agents concepts
 
+Social Eagle concepts on below repo
+
+https://github.com/gopinathan-1806/ai-preparation/tree/main
+
 ## LangGraph vs CrewAI vs AutoGen
 
 LangGraph - If you want sequential step of execution in graph way, use LangGraph in that case, it provides easy for human approval
