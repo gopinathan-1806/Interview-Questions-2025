@@ -762,3 +762,179 @@ Artizent -  Cloud AI  - 1st Round  - 12 Nov 2026
 14. Can an artificial intelligence language model prompt block or prevent injection attacks?
 15. Can a large language model prevent prompt injection on its own?
 
+==================================================================================>
+SONY (Virtusa) -   AI  - Final (3rd) Round  - 12 Nov 2026
+==================================================================================>
+
+1. What other artificial intelligence frameworks have you worked with besides CrewAI and LangGraph?
+2. When would you choose LangGraph versus CrewAI?
+3. Would you use an AI framework or AWS Lambda for fan-out parallel agent work and merging the results?
+4. How would you make a long-running graph agent durable and recover after it crashes?
+5. How do you prevent duplicate side effects when a restarted agent resumes from a checkpoint?
+6. How do you prevent two agents from performing the same operation at the same time?
+7. How would you troubleshoot an AI agent that works locally but gets out-of-memory errors in Amazon EKS?
+8. What are the most probable causes of an out-of-memory exception in an AI agent running in EKS?
+9. How does a process generally run out of memory?
+10. How do you distinguish a memory leak from a pod that simply needs more memory?
+11. Would adding more Kubernetes replicas make 50 concurrent agent jobs complete faster when each uses only 5–10% CPU but takes 20 minutes?
+12. How would you improve performance when the model provider is slow?
+13. How would you investigate an agent whose P95 execution time increased from 12 to 36 minutes, with 10% CPU and 20% model requests throttled?
+14. What would you investigate and do first to restore the critical production agent from 36-minute P95 execution time to 12 minutes?
+15. How would you prevent a future incident where the L1 provider is the bottleneck?
+16. How would you protect the system if the provider has a temporary outage or performance problem?
+17. What types of models do you usually use: open-source, locally deployed, or provider APIs?
+18. How would you reduce agent costs from $2,000 to $500 per workload without reducing output quality?
+19. Design a reliable, scalable AI code review service for GitHub pull requests with a 10-minute service-level agreement, retries, deduplication, and protection against outdated reviews
+20. 
+
+==================================================================================>
+Elastic  -   AI  - Director Round  - 13 Nov 2026
+==================================================================================>
+
+1. What is the most complex AI agent you have created so far?
+2. How does the master agent aggregate information from the sub-agents?
+3. What non-functional requirements are you targeting?
+4. What is the total processing time for those alerts?
+5. What would you change in your design if the volume increased from 300 to 300,000 alerts?
+6. What is the biggest cluster node size you can scale up to?
+7. Handling 300,000 alerts when one alert takes over a minute to process
+8. What else can we do to handle 300,000 alerts besides expanding the cluster?
+9. Will Kubernetes node auto-scaling alone meet the requirement for 1,000x scale?
+10. How would you configure a fast memory database?
+11. If you were the CEO of LangGraph, what is the first new feature you would develop?
+12. Have you used LangSmith along with DeepEval?
+13. How would you set up an evaluation framework for artificial intelligence agents?
+14. What is the major difference between LangSmith and DeepEval?
+15. How did you go about creating the evaluation framework?
+16. How do you build a custom evaluation framework from scratch without commercial tools?
+17. How do we know if the agent's answer is correct when no ground truth is provided?
+18. How do you validate the user input as a validation agent?
+19. How do you algorithmically validate that a response is correct as a validation agent?
+20. Have you used golden datasets in your evaluations?
+
+
+==================================================================================>
+Cisco -   FDE  - 2nd Round  - 13 Nov 2026
+==================================================================================>
+
+1. Deep dive into a generative AI project, architecture, stakeholders, and challenges
+2. What is the success criteria and how do they measure if this is good enough?
+3. Did they set a specific target score for accuracy and faithfulness?
+4. How do you measure hallucination and why is it set to 5%?
+5. How does this automated hallucination tracking module work?
+6. How does the fact-checking and hallucination evaluation run daily?
+7. How does DeepEval work under the hood (LLM as a judge versus semantic comparison)?
+8. How do you configure DeepEval or define what counts as a hallucination?
+9. What is the architecture of your master agent and sub-agents deployed in Kubernetes?
+10. How do you handle authentication, authorization, and guardrails for the master and sub-agents to prevent unsafe actions?
+11. Who has access to these monitoring dashboards and what are their permissions?
+
+==================================================================================>
+Norstella -   AI  - 1st Round  - 20 Nov 2026
+==================================================================================>
+
+1. Explain the large language model evaluation framework you built using large language model as a judge.
+2. Give an example of a metric used in the evaluation framework
+3. Real-world example of how the evaluation and citation framework worked
+4. Handling latency when querying the database
+5. Improvements made to speed up database fetches
+6. How does the large language model generate or handle queries to fetch pricing data from the database?
+7. How did you lead the adoption of AI coding assistants like GitHub Copilot, Claude Code, and Cursor across engineering teams?
+8. How did you address roadblocks, communication, and set processes during AI tool adoption?
+9. What additional benefits does Autogen provide over other frameworks like LangChain?
+10. Why did you choose AutoGen over other frameworks like CrewAI or LangGraph?
+11. Tell me about when the agent system had its worst failure, like a hallucination, cost spike, or infinite loop.
+12. How did you fix or prevent those infinite loops and hallucinations in production?
+13. What would you change in the agent architecture based on that failure?
+14. How did you find out about the token exhaustion issue?
+15. What were the results of the model benchmarking on quality, latency, and cost?
+16. What was the ground truth used for your model quality evaluations?
+17. What was the ground truth dataset used for evaluations?
+18. What model did you use as the LLM judge?
+19. What is the purpose of the ground truth dataset if you use model-as-a-judge evaluation?
+20. Why use n8n instead of other tools like AWS Lambda or GitHub Actions for the automation?
+21. 
+
+
+==================================================================================>
+Verizon -   AI  - 1st Round  - 25 Nov 2026
+==================================================================================>
+
+1. Pivoting thought process from virtualization to service layers
+2. Balancing infrastructure constraints with AI innovation
+3. Why are Large Language Models generative compared to earlier models?
+4. Why did Generative AI make a big difference compared to earlier models?
+5. Why did generative AI disrupt the industry compared to deterministic systems?
+6. Why are Large Language Models generative and how does that make them different?
+7. Why is a Large Language Model called a generative model?
+8. Prompt engineering approach and standards
+9. System instructions versus user instructions in prompts
+10. Behavior of Large Language Model inside an isolated VPC versus connected to the internet
+11. How is the context layer carried forward in an internal agent chat system inside a virtual private cloud?
+12. How does LangGraph handle context and state management compared to what we have to build manually?
+13. How hands-on are you with short-term memory, long-term memory, session state, and checkpoints in AI agent frameworks?
+14. How would you approach building a quick chat-based agent system?
+15. How would you architect and implement a Slack bot agent to automatically answer questions, and what is your thought process?
+16. How do you structure the LangGraph workflow with retrieval-augmented generation as nodes within the graph?
+17. How to implement a planner node in a graph-based agent architecture?
+18. What are the drawbacks or negative things associated with using a planner in agent systems?
+19. What are your thoughts on deep agents?
+20. Focus on workflows vs deep agents
+21. What is an Agent Harness?
+22. What portion of a Slack bot solution is the agent harness?
+23. Examples of agent harnesses in developer tools and how they work
+24. How would you approach building a custom agent harness for an internal tool?
+25. How is the software development life cycle driven with artificial intelligence?
+
+==================================================================================>
+BMW -   AI  - 1st Round  - 25 Nov 2026
+==================================================================================>
+
+1. Internal working of a language model from input to final response
+2. How does the similarity logic work internally in the model during generation?
+3. What are transformer layers and how do they work internally?
+4. What happens after converting tokens into vector embeddings?
+5. What is the next step for vector embeddings in a standard large language model?
+6. How does a standard large language model process vector embeddings to generate output?
+7. Have you worked more on the application side or the training side of models?
+8. Are you using third-party APIs like OpenAI or hosting models in-house?
+9. Have you deployed models yourself or just used existing model access?
+10. What are the different chunking strategies you have worked with or know?
+11. How do you handle documents that contain images in a retrieval-augmented generation pipeline?
+12. How do you handle complex images like product diagrams or architectures that need full visual context?
+13. How do you handle images where text descriptions and labels are separated from the visual elements?
+14. What is a multimodal model and how does it work?
+15. Handling retrieved information split across hundreds of chunks from a large document
+16. How does a reranker work in search and retrieval systems?
+17. How does a reranker work under the hood?
+18. Difference between vector similarity search and reranker logic
+19. Have you used any reranker in your projects?
+20. Which reranker did you use?
+21. Is the BGE reranker open source?
+22. How did you access the rerankers?
+23. Difference between FAISS, Chroma DB, and Pinecone
+24. Indexing algorithms used by vector databases
+25. Pinecone usage confirmation
+26. How do you evaluate a retrieval-augmented generation system?
+27. Use of precision and recall in evaluation
+28. What is the difference between precision and recall?
+29. How to measure precision and recall for vector database retrieval
+30. Which metric depends on ground truth?
+31. Why does recall depend on ground truth?
+32. How do you measure hallucination?
+33. Which framework are you using for Generative Artificial Intelligence development?
+34. What is the difference between LangChain, CrewAI or AutoGen, and LlamaIndex?
+35. Is human in the loop supported in all three frameworks?
+36. How does human in the loop work in LangGraph?
+37. What is the specific method or feature called in LangGraph code for human in the loop?
+38. How is human in the loop enabled in the code implementation?
+39. What is the difference between interrupt and human in the loop in LangChain and LangGraph?
+40. Is it possible to run multiple agents in parallel using LangGraph?
+41. Is it parallel or concurrent execution in LangGraph?
+42. What is the difference between concurrent execution and parallel execution?
+43. How are multiple tasks handled in concurrency?
+44. How do you handle high concurrent requests to a large language model API server where each request has high latency?
+45. How do you handle high concurrent requests to an LLM server with high latency?
+46. How does caching or asynchronous processing work in this architecture?
+47. 
+
