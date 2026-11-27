@@ -478,6 +478,16 @@ guardrails:
 
 <img width="674" height="665" alt="image" src="https://github.com/user-attachments/assets/d354ec11-9f59-44f9-89e5-73f27da3fde8" />
 
+## Diff b/w Sync and async process
+
+<img width="600" height="411" alt="image" src="https://github.com/user-attachments/assets/22343541-186a-42d3-b544-0be25f1773b6" />
+
+## Diff concurrent and parallel process
+
+<img width="711" height="781" alt="image" src="https://github.com/user-attachments/assets/54ca50ad-d4e4-414c-beac-580703331885" />
+
+
+
 
 
 
