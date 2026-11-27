@@ -468,6 +468,17 @@ guardrails:
 
 <img width="1536" height="1024" alt="AWS Multi-Agent RAG Architecture" src="https://github.com/user-attachments/assets/2b30ebba-96b5-4928-addc-640231b38c32" />
 
+## LLM working flow
+
+<img width="663" height="749" alt="image" src="https://github.com/user-attachments/assets/812287f6-d707-4f6d-a823-b3225c8c99f5" />
+
+## Indexing algorithms used by Vector Databases
+
+<img width="639" height="664" alt="image" src="https://github.com/user-attachments/assets/1d4cbb14-7887-45d0-8150-5b6b2b3dad1a" />
+
+<img width="674" height="665" alt="image" src="https://github.com/user-attachments/assets/d354ec11-9f59-44f9-89e5-73f27da3fde8" />
+
+
 
 
 
